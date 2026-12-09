@@ -4,6 +4,7 @@
   "description": "Tom D'Roza's Resume",
   "main": "index.js",
   "scripts": {
+    "build": "npm run analyze && npm run createCVHTML && npm run createCVPDF && npm run createResumeHTML",
     "createCVHTML": "hackmyresume build cv.json to out/index.html -t positive",
     "createCVPDF": "node scripts/print-with-puppeteer.js",
     "createResumeHTML": "hackmyresume build cv.json to out/index.html -t ./themes/jsonresume-theme-orbit-custom",
@@ -31,6 +32,6 @@
     "jsonresume-theme-eloquent": "^4.1.0",
     "jsonresume-theme-modern": "0.0.18",
     "jsonresume-theme-orbit": "^0.5.3",
-    "puppeteer": "^1.11.0"
+    "puppeteer": "^26.1.0"
   }
 }
