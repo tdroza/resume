@@ -18,7 +18,7 @@
     "summary": "Scrum Master at BJSS",
     "history": [
       {
-	    "postition": "Tech Lead",
+	    "position": "Tech Lead",
         "employer": "CGI. Client: National Healthcare Provider",
       	"summary": "Tech Lead for one of the development teams (around 10 people) on a large project developing and maintaining a centralised patient communications system aiming to saive £45m annually in communication costs. Responsible for the technical direction, component designs, code quality. Working with Product Owners, Delivery Managers, Business Analysts to capture requirements, manage backlogs, esimtate and plan. Taking high level requirements and producing architecture designs and acceptance criteria and communicate this to the development team. My team has been responsible for features that have onboarded several new integrators to the system and have directly increased message volumes by over 10million messages annually.",
         "current": true,
@@ -28,7 +28,7 @@
         "url": "https://cgi.com/"
       },		
       {
-	    "postition": "Delivery Manager",
+	    "position": "Delivery Manager",
         "employer": "BJSS. Client: National Healthcare Provider",
       	"summary": "Delivery Manager for a small team prototyping a lightweight event based pub/sub notification system. Reporting directly to Programme Director. Responsible for managing stakeholder relationships, backlog management, resourcing, requirements prioritisation, comms to client and internal reporting.",
         "current": true,
@@ -38,7 +38,7 @@
         "url": "https://bjss.com/"
       },
       {
-	    "postition": "Tech Lead",
+	    "position": "Tech Lead",
         "employer": "BJSS. Client: National Healthcare Provider",
       	"summary": "Temporary position as Tech Lead for an established team taking a digital signature project through the final stages to initial production release.",
         "current": true,
@@ -48,7 +48,7 @@
         "url": "https://bjss.com/"
       },		
       {
-	    "postition": "Tech Lead / Scrum Master",
+	    "position": "Tech Lead / Scrum Master",
         "employer": "BJSS. Client: National Healthcare Provider",
       	"summary": "Tom's role as Tech Lead and Scrum Master involved the day-to-day running of all 3 development teams (10 to 12 people per team), planning releases, and running of all sprint events (estimation, sprint planning, stand-ups, retrospectives), as well as setup and reporting of Jira workflows, dashboards kanbans and filters. This project delivered a critical benefit to Hospital Emergency departments helping them to manage their capacity in order to allieviate winter pressures and manage waiting times during the Covid-19 pandemic. The project was delivered to incredibly challenging timescales, moving from establishing a team in Sprint 0 to MVP release in 3 months. Key to Tom's role was coordinating the teams, ensuring the technical quality and prioritising necessary changes for the initial release.",
         "current": true,
