@@ -1,7 +1,7 @@
 {
   "name": "Tom D'Roza",
   "info": {
-    "label": "Scrum Master / Team Lead at BJSS",
+    "label": "Team Lead / Scrum Master / at CGI",
     "image": "https://gravatar.com/avatar/9446f5a21bc9fd7d366dc5517d2df4e6?s=250",
     "brief": "Tom is a confident and highly motivated individual with excellent technical, organisational, and communication skills. An advocate of Agile development methodologies, Tom is an experienced professional software engineer and technical team lead. His career spans over twenty years in fields that include Healthcare, Commoditites Trading, Enterprise Web, Mobile and Location Based Services."
   },
@@ -15,12 +15,12 @@
     "country": "United Kingdom"
   },
   "employment": {
-    "summary": "Scrum Master at BJSS",
+    "summary": "Tech Lead at CGI",
     "history": [
       {
 	    "position": "Tech Lead",
         "employer": "CGI. Client: National Healthcare Provider",
-      	"summary": "Tech Lead for one of the development teams (around 10 people) on a large project developing and maintaining a centralised patient communications system aiming to saive £45m annually in communication costs. Responsible for the technical direction, component designs, code quality. Working with Product Owners, Delivery Managers, Business Analysts to capture requirements, manage backlogs, esimtate and plan. Taking high level requirements and producing architecture designs and acceptance criteria and communicate this to the development team. My team has been responsible for features that have onboarded several new integrators to the system and have directly increased message volumes by over 10million messages annually.",
+      	"summary": "Tech Lead for a development team of around 10 people on a key client project developing and maintaining a centralised patient communications system aiming to save £45m annually in communication costs. Responsible for technical direction, component designs, code quality & security, resourcing and development of team members. Working with Product Owners, Delivery Managers, Business Analysts to capture requirements, manage backlogs, esimtate and plan. Taking high level requirements and producing architecture designs & acceptance criteria and communicating this to the development team. My team has been responsible for features that have onboarded several new integrators to the system and have directly increased text message volumes by over 10 million messages annually, supporting the move to digital communications.",
         "current": true,
         "start": "2024-02-01",
 	      "end": "",
@@ -31,7 +31,7 @@
 	    "position": "Delivery Manager",
         "employer": "BJSS. Client: National Healthcare Provider",
       	"summary": "Delivery Manager for a small team prototyping a lightweight event based pub/sub notification system. Reporting directly to Programme Director. Responsible for managing stakeholder relationships, backlog management, resourcing, requirements prioritisation, comms to client and internal reporting.",
-        "current": true,
+        "current": false,
         "start": "2022-12-01",
 	      "end": "2024-01-31",
         "location": "Remote/Leeds, West Yorkshire, UK",
@@ -40,8 +40,8 @@
       {
 	    "position": "Tech Lead",
         "employer": "BJSS. Client: National Healthcare Provider",
-      	"summary": "Temporary position as Tech Lead for an established team taking a digital signature project through the final stages to initial production release.",
-        "current": true,
+      	"summary": "Temporary position as Tech Lead for an established team taking a digital signature project through the final stages of development and assurance to initial production release.",
+        "current": false,
         "start": "2021-04-01",
 	      "end": "2022-1-30",
         "location": "Remote/Leeds, West Yorkshire, UK",
@@ -50,8 +50,8 @@
       {
 	    "position": "Tech Lead / Scrum Master",
         "employer": "BJSS. Client: National Healthcare Provider",
-      	"summary": "Tom's role as Tech Lead and Scrum Master involved the day-to-day running of all 3 development teams (10 to 12 people per team), planning releases, and running of all sprint events (estimation, sprint planning, stand-ups, retrospectives), as well as setup and reporting of Jira workflows, dashboards kanbans and filters. This project delivered a critical benefit to Hospital Emergency departments helping them to manage their capacity in order to allieviate winter pressures and manage waiting times during the Covid-19 pandemic. The project was delivered to incredibly challenging timescales, moving from establishing a team in Sprint 0 to MVP release in 3 months. Key to Tom's role was coordinating the teams, ensuring the technical quality and prioritising necessary changes for the initial release.",
-        "current": true,
+      	"summary": "Tom's role as Tech Lead and Scrum Master involved the day-to-day running of all 3 development teams (10 to 12 people per team), planning releases, and running of all sprint events (estimation, sprint planning, stand-ups, retrospectives), as well as setup and reporting of Jira workflows, dashboards, kanbans and filters. This project delivered a critical benefit to Hospital Emergency Departments helping them to manage their capacity in order to allieviate winter pressures and manage waiting times during the Covid-19 pandemic. The project was delivered to incredibly challenging timescales, moving from establishing a team in Sprint 0 to MVP release in 3 months. Key to Tom's role was coordinating the teams, ensuring the technical quality and prioritising necessary changes for the initial release.",
+        "current": false,
         "start": "2020-08-04",
 	      "end": "2021-03-31",
         "location": "Remote/Leeds, West Yorkshire, UK",
