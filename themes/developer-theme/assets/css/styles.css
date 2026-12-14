@@ -6,6 +6,14 @@
  * Copyright: 3rd Wave Media Ltd.
  * Website: https://themes.3rdwavemedia.com/
 */
+:root {
+  /* Predominant turquoise sampled from the profile image. */
+  --accent: #58b6c9;
+  --accent-strong: #397683;
+  --accent-hover: #2e5e69;
+  --accent-soft: #cde9ef;
+}
+
 body {
   font-family: 'Lato', arial, sans-serif;
   color: #434343;
@@ -22,7 +30,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-  color: #3AAA64;
+  color: var(--accent-strong);
   -webkit-transition: all 0.4s ease-in-out;
   -moz-transition: all 0.4s ease-in-out;
   -ms-transition: all 0.4s ease-in-out;
@@ -32,7 +40,7 @@ a {
 
 a:hover {
   text-decoration: underline;
-  color: #2d844e;
+  color: var(--accent-hover);
 }
 
 a:focus {
@@ -65,30 +73,30 @@ a:focus {
 }
 
 a.btn-cta-primary, .btn-cta-primary {
-  background: #54ba4e;
-  border: 1px solid #54ba4e;
+  background: var(--accent-strong);
+  border: 1px solid var(--accent-strong);
   color: #fff;
   font-weight: 600;
   text-transform: uppercase;
 }
 
 a.btn-cta-primary:hover, .btn-cta-primary:hover {
-  background: #49ac43;
-  border: 1px solid #49ac43;
+  background: var(--accent-hover);
+  border: 1px solid var(--accent-hover);
   color: #fff;
 }
 
 a.btn-cta-secondary, .btn-cta-secondary {
-  background: #479FC8;
-  border: 1px solid #479FC8;
+  background: var(--accent-strong);
+  border: 1px solid var(--accent-strong);
   color: #fff;
   font-weight: 600;
   text-transform: uppercase;
 }
 
 a.btn-cta-secondary:hover, a.btn-cta-secondary:not(:disabled):not(.disabled):active:focus, .btn-cta-secondary:hover, .btn-cta-secondary:not(:disabled):not(.disabled):active:focus {
-  background: #3893bd;
-  border: 1px solid #3893bd;
+  background: var(--accent-hover);
+  border: 1px solid var(--accent-hover);
   color: #fff;
   box-shadow: none;
 }
@@ -98,7 +106,7 @@ a.btn-cta-secondary:hover, a.btn-cta-secondary:not(:disabled):not(.disabled):act
 }
 
 .badge-theme {
-  background: #3AAA64;
+  background: var(--accent-strong);
   font-size: 12px;
   color: #fff;
   border-radius: 2px;
@@ -186,7 +194,7 @@ a.dotted-link:hover {
   gap: 12px;
   margin-top: 0;
   margin-bottom: 30px;
-  color: #545e69;
+  color: var(--accent);
   font-size: 24px;
   line-height: 1.35;
 }
@@ -200,7 +208,7 @@ a.dotted-link:hover {
   height: 30px;
   margin-top: 1px;
   border-radius: 50%;
-  background: #54ba4e;
+  background: var(--accent);
   color: #fff;
   font-size: 16px;
 }
@@ -281,7 +289,7 @@ a.dotted-link:hover {
 }
 
 .latest .has-ribbon .text {
-  background: #3AAA64;
+  background: var(--accent-strong);
   color: #fff;
 }
 
@@ -306,7 +314,7 @@ a.dotted-link:hover {
   text-align: center;
   text-transform: uppercase;
   color: #fff;
-  background-color: #479FC8;
+  background-color: var(--accent-strong);
   -webkit-transform: rotate(45deg) translate3d(0, 0, 0);
   -moz-transform: rotate(45deg) translate3d(0, 0, 0);
   -ms-transform: rotate(45deg) translate3d(0, 0, 0);
@@ -317,7 +325,7 @@ a.dotted-link:hover {
   content: '';
   position: absolute;
   bottom: -5px;
-  border-top: 5px solid #276582;
+  border-top: 5px solid var(--accent-hover);
   border-left: 5px solid transparent;
   border-right: 5px solid transparent;
 }
@@ -459,7 +467,7 @@ a.dotted-link:hover {
 
 .skills .skillset .level-bar-inner {
   height: 15px;
-  background: #66cb8c;
+  background: var(--accent);
 }
 
 .skills .svg-inline--fa {
@@ -480,7 +488,7 @@ a.dotted-link:hover {
 .testimonials .item .quote {
   color: #666;
   font-size: 16px;
-  border-left: 5px solid #9fdeb7;
+  border-left: 5px solid var(--accent-soft);
   padding: 5px 15px;
   margin-bottom: 15px;
 }
@@ -490,7 +498,7 @@ a.dotted-link:hover {
 }
 
 .testimonials .item .quote .svg-inline--fa {
-  color: #79d19a;
+  color: var(--accent);
   margin-right: 15px;
 }
 
@@ -528,7 +536,6 @@ a.dotted-link:hover {
   font-size: 13px;
   color: #999;
   font-weight: 600;
-  padding-left: 25px;
 }
 
 .education .item .university .year {
@@ -554,7 +561,7 @@ a.dotted-link:hover {
 }
 
 .languages .item .svg-inline--fa {
-  color: #79d19a;
+  color: var(--accent);
 }
 
 /* Blog Section */
@@ -672,8 +679,8 @@ a.dotted-link:hover {
 }
 
 .dark-mode-switch .form-check-input:checked {
-  background-color: #54ba4e;
-  border-color: #54ba4e;
+  background-color: var(--accent);
+  border-color: var(--accent);
 }
 
 .dark-mode-switch .form-check-input:focus {
@@ -688,7 +695,7 @@ body[data-theme="dark"] {
 }
 
 body[data-theme="dark"] a:hover {
-  color: #53c47d;
+  color: var(--accent);
 }
 
 body[data-theme="dark"] a.btn:hover {
@@ -696,7 +703,7 @@ body[data-theme="dark"] a.btn:hover {
 }
 
 body[data-theme="dark"] .dark-mode-switch .form-check-input:focus {
-  border-color: #54ba4e;
+  border-color: var(--accent);
 }
 
 body[data-theme="dark"] .header {
@@ -728,7 +735,7 @@ body[data-theme="dark"] .section .section-inner {
 }
 
 body[data-theme="dark"] .section .heading {
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--accent);
 }
 
 body[data-theme="dark"] .experience .item .title {
@@ -778,11 +785,11 @@ body[data-theme="dark"] .aside .subheading {
 body[data-theme="dark"] .gha-header, body[data-theme="dark"] .gha-footer, body[data-theme="dark"] .gha-feed {
   background: #17191c;
   border-color: rgba(255, 255, 255, 0.1);
-  color: #3AAA64;
+  color: var(--accent);
 }
 
 body[data-theme="dark"] .gha-feed a {
-  color: #3AAA64;
+  color: var(--accent);
 }
 
 body[data-theme="dark"] .gha-header > .gha-github-icon,

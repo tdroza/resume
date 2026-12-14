@@ -33,6 +33,10 @@ Social links in the banner and Profile section derive their icons from
 (`GitHub` becomes `fa-github`). Use a brand icon name supported by the bundled
 Font Awesome icons. Missing or empty network names use a generic link icon.
 
+The theme's accent colours are CSS custom properties at the top of
+`themes/developer-theme/assets/css/styles.css`. The turquoise accent
+(`#58B6C9`) was sampled from the predominant colour in the profile image.
+
 # Deployment
 
 The [GitHub Actions workflow](.github/workflows/pages.yml) builds HTML and PDF
