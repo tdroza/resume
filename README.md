@@ -28,9 +28,10 @@ The Developer integration uses `themes/developer-theme/theme.json` and
 resume template. `scripts/build-resume-html.js` copies the assets listed in
 `theme.json` into `out` so the published page has its CSS, icons and scripts.
 
-Social links in the banner and Profile section select their icons from
-`social[].network` in `cv.json`. GitHub, Flickr, YouTube and Twitter are
-recognized regardless of capitalization; other networks use a generic link icon.
+Social links in the banner and Profile section derive their icons from
+`social[].network` in `cv.json`: the lowercase value is prefixed with `fa-`
+(`GitHub` becomes `fa-github`). Use a brand icon name supported by the bundled
+Font Awesome icons. Missing or empty network names use a generic link icon.
 
 # Deployment
 
