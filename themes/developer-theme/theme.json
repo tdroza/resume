@@ -3,6 +3,7 @@
   "description": "The Developer Bootstrap design populated from a FRESH resume.",
   "author": "Xiaoying Riley / 3rd Wave Media (original design)",
   "engine": "handlebars",
+  "template": "src/developer-html.html",
   "helpers": ["helpers/social-icons.js"],
   "assets": [
     "assets/css/styles.css",

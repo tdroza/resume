@@ -4,7 +4,9 @@ My CV, defined as JSON and generated/deployed in various formats:
 - [PDF](https://tdroza.github.io/resume/CV.pdf)
 
 # Tools
-- HackMyResume
+- Handlebars
+- Markdown-it
+- Puppeteer
 - GitHub Actions
 - FRESH Resume Schema
 
@@ -17,14 +19,14 @@ npm ci
 npm run build
 ```
 
-The build analyzes `cv.json`, renders the Positive theme for `out/CV.pdf`,
+The build validates `cv.json` and reports section counts, renders the Positive theme for `out/CV.pdf`,
 then renders the Developer theme for `out/index.html`. The PDF must be
 generated before the custom theme replaces the HTML. Puppeteer downloads
 the browser it needs during installation.
 
-The Developer integration uses `themes/developer-theme/theme.json` and
-`src/developer-html.html` to render `cv.json` as a FRESH theme.
-`scripts/build-resume-html.js` copies the assets listed in
+The shared renderer in `scripts/lib/render-resume.js` reads the FRESH profile
+directly. The Developer integration uses `themes/developer-theme/theme.json`
+and `src/developer-html.html`. `scripts/build-resume-html.js` copies the assets listed in
 `theme.json` into `out` so the published page has its CSS, icons and scripts.
 
 Social links in the banner and Profile section derive their icons from
@@ -40,10 +42,22 @@ Only the assets listed in the Developer theme's `theme.json` are required by
 the site. The unused Orbit theme and the upstream demo's RSS, GitHub Calendar
 and GitHub Activity plugins have been removed from the repository.
 
+The original Positive PDF stylesheet and an equivalent data template are kept
+in `themes/positive`, with the upstream MIT license. The build no longer installs
+HackMyResume's pinned dependency tree. The profile JSON, PDF print settings,
+Developer design and public URLs are preserved. `npm run analyze` validates the
+profile structure and prints section counts; HackMyResume's coverage/keyword
+analysis and additional export formats are no longer provided.
+
+Run `npm test` for rendering, private-field, escaping and link-safety regression
+checks, and `npm audit --audit-level=low` for the installed dependency audit.
+Raw HTML in Markdown fields is escaped. Entries marked `"private": true` are
+excluded, and profile URLs are restricted to HTTP/HTTPS.
+
 # Deployment
 
 The [GitHub Actions workflow](.github/workflows/pages.yml) builds HTML and PDF
-on pull requests and pushes to `master`. Successful builds on `master` deploy
+on pull requests (including stacked PRs) and pushes to `master`. Successful builds on `master` deploy
 the `out` directory to GitHub Pages. You can also start the workflow manually
 from the repository's **Actions** tab; only runs on `master` deploy.
 
