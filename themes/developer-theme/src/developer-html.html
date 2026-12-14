@@ -156,8 +156,7 @@
                             {{#each RAW.education.history}}
                             <div class="item">
                                 <h3 class="title">{{#if title}}{{title}}{{else}}{{studyType}}{{#if area}} in {{area}}{{/if}}{{/if}}</h3>
-                                <h4 class="university">{{institution}}</h4>
-                                <p class="year">{{#if start}}{{dateRange . "YYYY"}}{{else}}{{#if end}}{{formatDate end "YYYY"}}{{/if}}{{/if}}</p>
+                                <h4 class="university">{{institution}}{{#if start}} <span class="year text-nowrap">({{dateRange . "YYYY"}})</span>{{else}}{{#if end}} <span class="year text-nowrap">({{formatDate end "YYYY"}})</span>{{/if}}{{/if}}</h4>
                                 {{#if grade}}<p>{{grade}}</p>{{/if}}
                                 {{#with (lookup @root.r.education.history @index)}}{{{summary}}}{{/with}}
                             </div>
