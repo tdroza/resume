@@ -25,7 +25,7 @@
                         {{#if RAW.social}}
                         <ul class="social list-inline">
                             {{#each RAW.social}}
-                            <li class="list-inline-item"><a href="{{url}}" aria-label="{{network}}" title="{{network}}"><i class="fas fa-link" aria-hidden="true"></i></a></li>
+                            <li class="list-inline-item"><a href="{{url}}" aria-label="{{network}}" title="{{network}}"><i class="{{socialIcon network}}" aria-hidden="true"></i></a></li>
                             {{/each}}
                         </ul>
                         {{/if}}
@@ -124,7 +124,7 @@
                                 {{#if RAW.contact.email}}<li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:{{RAW.contact.email}}">{{RAW.contact.email}}</a></li>{{/if}}
                                 {{#if RAW.contact.phone}}<li><i class="fas fa-phone" aria-hidden="true"></i> {{RAW.contact.phone}}</li>{{/if}}
                                 {{#if RAW.contact.website}}<li><i class="fas fa-link" aria-hidden="true"></i> <a href="{{RAW.contact.website}}">{{RAW.contact.website}}</a></li>{{/if}}
-                                {{#each RAW.social}}<li><i class="fas fa-link" aria-hidden="true"></i> <a href="{{url}}">{{network}}</a></li>{{/each}}
+                                {{#each RAW.social}}<li><i class="{{socialIcon network}}" aria-hidden="true"></i> <a href="{{url}}">{{network}}</a></li>{{/each}}
                             </ul>
                         </div>
                     </div>
