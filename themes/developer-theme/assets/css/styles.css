@@ -10,6 +10,7 @@
   /* Predominant turquoise sampled from the profile image. */
   --accent: #58b6c9;
   --accent-strong: #397683;
+  --accent-link: var(--accent-strong);
   --accent-hover: #2e5e69;
   --accent-soft: #cde9ef;
 }
@@ -30,7 +31,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-  color: var(--accent-strong);
+  color: var(--accent-link);
   -webkit-transition: all 0.4s ease-in-out;
   -moz-transition: all 0.4s ease-in-out;
   -ms-transition: all 0.4s ease-in-out;
@@ -641,9 +642,14 @@ a.dotted-link:hover {
 
 /* ======= Footer ======= */
 .footer {
+  --accent-link: var(--accent);
   background: #32383e;
   color: #fff;
   padding: 10px 0;
+}
+
+.footer a:hover {
+  color: var(--accent-soft);
 }
 
 .footer .copyright {
@@ -689,13 +695,14 @@ a.dotted-link:hover {
 }
 
 body[data-theme="dark"] {
+  --accent-link: var(--accent);
   background: #17191c;
   /* Github Activity Dark Mode */
   /* Github activity */
 }
 
 body[data-theme="dark"] a:hover {
-  color: var(--accent);
+  color: var(--accent-soft);
 }
 
 body[data-theme="dark"] a.btn:hover {
