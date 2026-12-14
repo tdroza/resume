@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="HackMyResume Developer theme">
+    <title>{{RAW.name}} — {{RAW.info.label}}</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script defer src="assets/fontawesome/js/all.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col">
+                    {{#if RAW.info.image}}<img class="profile-image img-fluid float-start rounded-circle" src="{{RAW.info.image}}" alt="{{RAW.name}}">{{/if}}
+                    <div class="profile-content">
+                        {{! Original text is escaped by Handlebars; r is reserved for Markdown content. }}
+                        <h1 class="name">{{RAW.name}}</h1>
+                        <h2 class="desc">{{RAW.info.label}}</h2>
+                        {{#if RAW.social}}
+                        <ul class="social list-inline">
+                            {{#each RAW.social}}
+                            <li class="list-inline-item"><a href="{{url}}" aria-label="{{network}}" title="{{network}}"><i class="{{socialIcon network}}" aria-hidden="true"></i></a></li>
+                            {{/each}}
+                        </ul>
+                        {{/if}}
+                    </div>
+                </div>
+                <div class="col-12 col-md-auto">
+                    <div class="dark-mode-switch d-flex">
+                        <div class="form-check form-switch mx-auto mx-md-0">
+                            <input type="checkbox" class="form-check-input me-2" id="darkSwitch">
+                            <label class="custom-control-label" for="darkSwitch">Dark Mode</label>
+                        </div>
+                    </div>
+                    <a class="btn btn-cta-primary" href="CV.pdf"><i class="fas fa-download" aria-hidden="true"></i> Download CV</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container sections-wrapper py-5">
+        <div class="row">
+            <div class="primary col-lg-8 col-12">
+                {{#if r.info.brief}}
+                <section class="about section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-user"></i></span><span>About Me</span></h2>
+                        <div class="content">{{{r.info.brief}}}</div>
+                    </div>
+                </section>
+                {{/if}}
+
+                {{#if r.employment.history}}
+                <section class="experience section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></span><span>Work Experience</span></h2>
+                        <div class="content">
+                            {{#each RAW.employment.history}}
+                            <div class="item">
+                                <h3 class="title">{{#if position}}{{position}} — {{/if}}<span class="place">{{#if url}}<a href="{{url}}">{{employer}}</a>{{else}}{{employer}}{{/if}}</span></h3>
+                                <p class="year">{{dateRange . "YYYY"}}{{#if location}} · {{location}}{{/if}}</p>
+                                {{#with (lookup @root.r.employment.history @index)}}
+                                {{{summary}}}
+                                {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
+                                {{/with}}
+                                {{#if keywords}}<p class="text-muted">{{#each keywords}}<span class="badge bg-secondary me-1">{{this}}</span>{{/each}}</p>{{/if}}
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </section>
+                {{/if}}
+
+                {{#if r.projects}}
+                <section class="projects section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-folder-open"></i></span><span>Projects</span></h2>
+                        <div class="content">
+                            {{#each RAW.projects}}
+                            <div class="item">
+                                <h3 class="title">{{#if url}}<a href="{{url}}">{{title}}</a>{{else}}{{title}}{{/if}}</h3>
+                                {{#with (lookup @root.r.projects @index)}}
+                                {{{summary}}}
+                                {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
+                                {{/with}}
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </section>
+                {{/if}}
+
+                {{#if r.writing}}
+                <section class="projects section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-book"></i></span><span>Publications</span></h2>
+                        <div class="content">
+                            {{#each RAW.writing}}
+                            <div class="item">
+                                <h3 class="title">{{#if url}}<a href="{{url}}">{{title}}</a>{{else}}{{title}}{{/if}}</h3>
+                                <p>{{publisher.name}}{{#if date}} · {{formatDate date "YYYY"}}{{/if}}</p>
+                                {{#with (lookup @root.r.writing @index)}}{{{summary}}}{{/with}}
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </section>
+                {{/if}}
+            </div>
+
+            <div class="secondary col-lg-4 col-12">
+                <aside class="info aside section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-address-card"></i></span><span>Profile</span></h2>
+                        <div class="content">
+                            <ul class="list-unstyled">
+                                {{#if RAW.location}}<li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{RAW.location.city}}{{#if RAW.location.region}}, {{RAW.location.region}}{{/if}}{{#if RAW.location.country}}, {{RAW.location.country}}{{/if}}</li>{{/if}}
+                                {{#if RAW.contact.email}}<li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:{{RAW.contact.email}}">{{RAW.contact.email}}</a></li>{{/if}}
+                                {{#if RAW.contact.phone}}<li><i class="fas fa-phone" aria-hidden="true"></i> {{RAW.contact.phone}}</li>{{/if}}
+                                {{#if RAW.contact.website}}<li><i class="fas fa-link" aria-hidden="true"></i> <a href="{{RAW.contact.website}}">{{RAW.contact.website}}</a></li>{{/if}}
+                                {{#each RAW.social}}<li><i class="{{socialIcon network}}" aria-hidden="true"></i> <a href="{{url}}">{{network}}</a></li>{{/each}}
+                            </ul>
+                        </div>
+                    </div>
+                </aside>
+
+                {{#if r.skills.sets}}
+                <aside class="skills aside section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-rocket"></i></span><span>Skills</span></h2>
+                        <div class="content">
+                            <div class="skillset">
+                                {{#each RAW.skills.sets}}
+                                <div class="item">
+                                    <h3 class="level-title">{{name}}</h3>
+                                    <p>{{#each skills}}<span class="badge bg-secondary me-1 mb-1">{{this}}</span>{{/each}}</p>
+                                </div>
+                                {{/each}}
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                {{/if}}
+
+                {{#if r.education.history}}
+                <aside class="education aside section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span><span>Education &amp; Certifications</span></h2>
+                        <div class="content">
+                            {{#each RAW.education.history}}
+                            <div class="item">
+                                <h3 class="title">{{#if title}}{{title}}{{else}}{{studyType}}{{#if area}} in {{area}}{{/if}}{{/if}}</h3>
+                                <h4 class="university">{{institution}}{{#if start}} <span class="year text-nowrap">({{dateRange . "YYYY"}})</span>{{else}}{{#if end}} <span class="year text-nowrap">({{formatDate end "YYYY"}})</span>{{/if}}{{/if}}</h4>
+                                {{#with (lookup @root.r.education.history @index)}}{{{summary}}}{{/with}}
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </aside>
+                {{/if}}
+
+                {{#if r.interests}}
+                <aside class="list aside section">
+                    <div class="section-inner shadow-sm rounded">
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-heart"></i></span><span>Interests</span></h2>
+                        <div class="content">
+                            {{#each RAW.interests}}
+                            <div class="item">
+                                <h3 class="title h6">{{name}}</h3>
+                                {{#with (lookup @root.r.interests @index)}}{{{summary}}}{{/with}}
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </aside>
+                {{/if}}
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <small class="copyright">Designed with <span class="visually-hidden">love</span><i class="fas fa-heart" aria-hidden="true"></i> by <a href="https://themes.3rdwavemedia.com" target="_blank" rel="noopener noreferrer">Xiaoying Riley</a> for developers</small>
+        </div>
+    </footer>
+    <script src="assets/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/plugins/dark-mode-switch/dark-mode-switch.min.js"></script>
+</body>
+</html>
