@@ -1,0 +1,14 @@
+{
+  "title": "Developer",
+  "description": "The Developer Bootstrap design populated from a FRESH resume.",
+  "author": "Xiaoying Riley / 3rd Wave Media (original design)",
+  "engine": "handlebars",
+  "assets": [
+    "assets/css/styles.css",
+    "assets/fontawesome/js/all.min.js",
+    "assets/plugins/bootstrap/css/bootstrap.min.css",
+    "assets/plugins/bootstrap/js/bootstrap.bundle.min.js",
+    "assets/plugins/dark-mode-switch/dark-mode-switch.min.js",
+    "favicon.ico"
+  ]
+}

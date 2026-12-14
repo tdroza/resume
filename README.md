@@ -18,9 +18,15 @@ npm run build
 ```
 
 The build analyzes `cv.json`, renders the Positive theme for `out/CV.pdf`,
-then renders the custom Orbit theme for `out/index.html`. The PDF must be
+then renders the Developer theme for `out/index.html`. The PDF must be
 generated before the custom theme replaces the HTML. Puppeteer downloads
 the browser it needs during installation.
+
+The Developer integration uses `themes/developer-theme/theme.json` and
+`src/developer-html.html` to render `cv.json` as a FRESH theme. The original
+`themes/developer-theme/index.html` is the upstream demo, rather than the
+resume template. `scripts/build-resume-html.js` copies the assets listed in
+`theme.json` into `out` so the published page has its CSS, icons and scripts.
 
 # Deployment
 
