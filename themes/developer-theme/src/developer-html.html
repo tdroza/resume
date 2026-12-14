@@ -50,7 +50,7 @@
                 {{#if r.info.brief}}
                 <section class="about section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">About Me</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-user"></i></span><span>About Me</span></h2>
                         <div class="content">{{{r.info.brief}}}</div>
                     </div>
                 </section>
@@ -59,7 +59,7 @@
                 {{#if r.employment.history}}
                 <section class="experience section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Work Experience</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></span><span>Work Experience</span></h2>
                         <div class="content">
                             {{#each RAW.employment.history}}
                             <div class="item">
@@ -80,7 +80,7 @@
                 {{#if r.projects}}
                 <section class="projects section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Projects</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-folder-open"></i></span><span>Projects</span></h2>
                         <div class="content">
                             {{#each RAW.projects}}
                             <div class="item">
@@ -99,7 +99,7 @@
                 {{#if r.writing}}
                 <section class="projects section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Publications</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-book"></i></span><span>Publications</span></h2>
                         <div class="content">
                             {{#each RAW.writing}}
                             <div class="item">
@@ -117,7 +117,7 @@
             <div class="secondary col-lg-4 col-12">
                 <aside class="info aside section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Profile</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-address-card"></i></span><span>Profile</span></h2>
                         <div class="content">
                             <ul class="list-unstyled">
                                 {{#if RAW.location}}<li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{RAW.location.city}}{{#if RAW.location.region}}, {{RAW.location.region}}{{/if}}{{#if RAW.location.country}}, {{RAW.location.country}}{{/if}}</li>{{/if}}
@@ -133,7 +133,7 @@
                 {{#if r.skills.sets}}
                 <aside class="skills aside section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Skills</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-rocket"></i></span><span>Skills</span></h2>
                         <div class="content">
                             <div class="skillset">
                                 {{#each RAW.skills.sets}}
@@ -151,7 +151,7 @@
                 {{#if r.education.history}}
                 <aside class="education aside section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Education &amp; Certifications</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span><span>Education &amp; Certifications</span></h2>
                         <div class="content">
                             {{#each RAW.education.history}}
                             <div class="item">
@@ -169,7 +169,7 @@
                 {{#if r.interests}}
                 <aside class="list aside section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Interests</h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-heart"></i></span><span>Interests</span></h2>
                         <div class="content">
                             {{#each RAW.interests}}
                             <div class="item">

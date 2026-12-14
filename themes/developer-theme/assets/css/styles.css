@@ -181,10 +181,34 @@ a.dotted-link:hover {
 }
 
 .section .heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
   margin-top: 0;
   margin-bottom: 30px;
   color: #545e69;
   font-size: 24px;
+  line-height: 1.35;
+}
+
+.section .heading .heading-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: #54ba4e;
+  color: #fff;
+  font-size: 16px;
+}
+
+.section .heading .heading-icon .svg-inline--fa {
+  margin: 0;
+  color: inherit;
+  position: static;
 }
 
 .section .content .more-link .svg-inline--fa {
