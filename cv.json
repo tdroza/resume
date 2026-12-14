@@ -222,6 +222,27 @@
   "education": {
     "level": "",
     "history": [
+	  {
+	    "title": "Mural Champion",
+	    "institution": "Mural",
+	    "studyType": "Certification",
+	    "area": "Advanced Mural skills for deeper collaboration, stronger facilitation, and more complex use cases",
+	    "end": "2026-12-11"
+	  },		
+	  {
+	    "title": "Certified Scrum Master",
+	    "institution": "Scrum.org",
+	    "studyType": "Certification",
+	    "area": "Certified Scrum Master",
+	    "end": "2006-01-01"
+	  },		
+	  {
+	    "title": "Sun Certified Java Programmer (SCJP) — Java 5",
+	    "institution": "Sun Microsystems",
+	    "studyType": "Certification",
+	    "area": "Java 5",
+	    "end": "2016-01-01"
+	  },		
       {
         "institution": "University of Nottingham",
         "start": "1996-09-01",
