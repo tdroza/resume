@@ -23,9 +23,8 @@ generated before the custom theme replaces the HTML. Puppeteer downloads
 the browser it needs during installation.
 
 The Developer integration uses `themes/developer-theme/theme.json` and
-`src/developer-html.html` to render `cv.json` as a FRESH theme. The original
-`themes/developer-theme/index.html` is the upstream demo, rather than the
-resume template. `scripts/build-resume-html.js` copies the assets listed in
+`src/developer-html.html` to render `cv.json` as a FRESH theme.
+`scripts/build-resume-html.js` copies the assets listed in
 `theme.json` into `out` so the published page has its CSS, icons and scripts.
 
 Social links in the banner and Profile section derive their icons from
@@ -36,6 +35,10 @@ Font Awesome icons. Missing or empty network names use a generic link icon.
 The theme's accent colours are CSS custom properties at the top of
 `themes/developer-theme/assets/css/styles.css`. The turquoise accent
 (`#58B6C9`) was sampled from the predominant colour in the profile image.
+
+Only the assets listed in the Developer theme's `theme.json` are required by
+the site. The unused Orbit theme and the upstream demo's RSS, GitHub Calendar
+and GitHub Activity plugins have been removed from the repository.
 
 # Deployment
 
