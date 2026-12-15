@@ -138,6 +138,11 @@ a.dotted-link:hover {
 }
 
 .header .profile-image {
+  width: 180px;
+  max-width: 100%;
+  max-height: 180px;
+  height: auto;
+  object-fit: contain;
   margin-right: 30px;
 }
 
@@ -444,7 +449,8 @@ a.dotted-link:hover {
   margin-bottom: 30px;
 }
 
-.skills .skillset .level-title {
+.skills .skillset .level-title,
+.list .level-title {
   font-size: 16px;
   position: relative;
   margin-top: 0;

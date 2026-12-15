@@ -172,7 +172,7 @@
                         <div class="content">
                             {{#each RAW.interests}}
                             <div class="item">
-                                <h3 class="title h6">{{name}}</h3>
+                                <h3 class="level-title">{{name}}</h3>
                                 {{#with (lookup @root.r.interests @index)}}{{{summary}}}{{/with}}
                             </div>
                             {{/each}}
