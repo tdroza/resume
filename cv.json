@@ -23,19 +23,35 @@
       	"summary": "Tech Lead for a development team of around 10 people on a key client project developing and maintaining a centralised patient communications system aiming to save £45m annually in communication costs. Responsible for technical direction, component designs, code quality & security, resourcing and development of team members. Working with Product Owners, Delivery Managers, Business Analysts to capture requirements, manage backlogs, esimtate and plan. Taking high level requirements and producing architecture designs & acceptance criteria and communicating this to the development team. My team has been responsible for features that have onboarded several new integrators to the system and have directly increased text message volumes by over 10 million messages annually, supporting the move to digital communications.",
         "current": true,
         "start": "2024-02-01",
-	      "end": "",
+	    "end": "",
         "location": "Remote/Leeds, West Yorkshire, UK",
-        "url": "https://cgi.com/"
-      },		
+        "url": "https://cgi.com/",
+        "keywords" [
+		  "cloud",
+		  "architecture",
+		  "design",
+		  "governance",
+		  "code quality",
+		  "event pub/sub",
+		  "monitoring",
+		  "reporting"
+        ],
+      },
       {
 	    "position": "Delivery Manager",
         "employer": "BJSS. Client: National Healthcare Provider",
       	"summary": "Delivery Manager for a small team prototyping a lightweight event based pub/sub notification system. Reporting directly to Programme Director. Responsible for managing stakeholder relationships, backlog management, resourcing, requirements prioritisation, comms to client and internal reporting.",
         "current": false,
         "start": "2022-12-01",
-	      "end": "2024-01-31",
+	    "end": "2024-01-31",
         "location": "Remote/Leeds, West Yorkshire, UK",
-        "url": "https://bjss.com/"
+        "url": "https://bjss.com/",
+        "keywords": [
+		  "event pub/sub",
+		  "delivery",
+		  "resourcing",
+		  "backlog management"
+        ],
       },
       {
 	    "position": "Tech Lead",
@@ -45,7 +61,11 @@
         "start": "2021-04-01",
 	      "end": "2022-1-30",
         "location": "Remote/Leeds, West Yorkshire, UK",
-        "url": "https://bjss.com/"
+        "url": "https://bjss.com/",
+        "keywords": [
+		  "assurance",
+		  "code quality"
+        ],
       },		
       {
 	    "position": "Tech Lead / Scrum Master",
@@ -55,7 +75,14 @@
         "start": "2020-08-04",
 	      "end": "2021-03-31",
         "location": "Remote/Leeds, West Yorkshire, UK",
-        "url": "https://bjss.com/"
+        "url": "https://bjss.com/",
+        "keywords": [
+		  "planning",
+		  "resourcing",
+		  "requirements",
+		  "architecture",
+		  "prioritisation"
+        ],
       },
       {
         "position": "Scrum Master",
@@ -67,22 +94,19 @@
         "location": "Leeds, West Yorkshire, UK",
         "url": "https://bjss.com/",
         "keywords": [
-          "Agile",
-          "Scrum",
-          "Java",
-          "Web",
-          "Javascript",
-          "AngularJS",
-          "Git",
-          "Quality",
-          "REST",
-          "API"
+          "agile",
+          "scrum",
+          "java",
+          "web",
+          "javascript",
+          "angularJS",
+          "git",
+          "code quality",
+          "rest",
+          "api",
+  		  "bid"
         ],
         "highlights": [
-          "Analysis of legacy application",
-          "Successful bid for new work",
-          "Elaboration",
-          "Team lead"
         ]
       },
       {
@@ -95,13 +119,11 @@
         "location": "Leeds, West Yorkshire, United Kingdom",
         "url": "https://bjss.com/",
         "keywords": [
-          "Scala",
-          "Ruby",
-          "C#"
+          "scala",
+          "ruby",
+          "c#"
         ],
         "highlights": [
-          "Scala",
-          "Developer"
         ]
       },
       {
@@ -114,13 +136,11 @@
         "location": "Leeds, West Yorkshire, United Kingdom",
         "url": "https://bjss.com/",
         "keywords": [
-          "Scala",
-          "Java",
-          "Ruby"
+          "scala",
+          "java",
+          "ruby"
         ],
         "highlights": [
-          "Scala",
-          "Java"
         ]
       },
       {
@@ -133,14 +153,12 @@
         "current": false,
         "location": "Martlesham, Ipswich, Suffolk, UK",
         "keywords": [
-          "XML",
-          "XSLT",
-          "Web",
-          "Google"
+          "xml",
+          "xslt",
+          "web",
+          "google"
         ],
         "highlights": [
-          "XML",
-          "XSLT"
         ]
       },
       {
@@ -153,13 +171,11 @@
         "url": "https://bt.com/",
         "current": false,
         "keywords": [
-          "Javascript",
-          "JQuery",
-          "Java"
+          "javascript",
+          "jquery",
+          "java"
         ],
         "highlights": [
-          "JQuery",
-          "Java"
         ]
       },
       {
@@ -172,16 +188,13 @@
         "url": "https://bt.com/",
         "location": "Martlesham, Ipswich, Suffolk, UK",
         "keywords": [
-          "Google",
-          "Maps",
-          "Javascript",
-          "JQuery",
-          "Agile"
+          "google",
+          "maps",
+          "javascript",
+          "jquery",
+          "agile"
         ],
         "highlights": [
-          "JQuery",
-          "Google Maps",
-          "Agile"
         ]
       },
       {
@@ -194,14 +207,13 @@
         "url": "https://bt.com/",
         "location": "Martlesham, Ipswich, Suffolk, UK",
         "keywords": [
-          "Location based services",
-          "Satellite",
-          "SMS",
-          "mobile"
+          "location based services",
+          "satellite",
+          "sms",
+          "mobile",
+		  "weblogic"
         ],
         "highlights": [
-          "Weblogic",
-          "Access control"
         ]
       },
       {
@@ -211,11 +223,11 @@
         "start": "1999-07-01",
         "end": "2003-04-03",
         "url": "https://bt.com/",
-        "keywords": [],
-        "highlights": [
-          "SMS",
+        "keywords": [
+          "sms",
           "mobile"
-        ]
+        ],
+        "hightlights": []
       }
     ]
   },
@@ -292,18 +304,25 @@
           "stand-ups",
           "retrospectives",
           "kanban",
-          "scrum"
+          "scrum",
+		  "triage",
+		  "prioritisation"
         ]
       },
       {
         "name": "Cloud Computing",
         "level": "intermediate",
         "skills": [
-          "AWS",
-          "SES",
-          "SQS",
-          "Aurora",
-          "RDS",
+          "aws",
+          "ses",
+          "sqs",
+		  "cloudwatch",
+		  "dynamodb",
+		  "s3",
+		  "",
+		  "",
+          "aurora",
+          "rds",
           "lambda"
         ]
       },
@@ -315,7 +334,8 @@
           "junit",
           "test-ng",
           "spring",
-          "hibernate"
+          "hibernate",
+		  "typescript"
         ]
       },
       {
@@ -327,7 +347,7 @@
           "sass",
           "php",
           "javascript",
-          "angular JS"
+          "angularjs"
         ]
       },
       {
@@ -335,7 +355,8 @@
         "level": "intermediate",
         "skills": [
           "postgresql",
-          "mysql"
+          "mysql",
+		   "dynamodb"
         ]
       }
     ]
