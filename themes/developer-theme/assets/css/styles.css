@@ -369,6 +369,11 @@ a.dotted-link:hover {
   margin-bottom: 30px;
 }
 
+.experience .item .summary p {
+  border-left: 4px solid var(--accent);
+  padding-left: 15px;
+}
+
 .experience .item .title {
   font-size: 16px;
   margin-top: 0;
