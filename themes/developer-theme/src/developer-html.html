@@ -59,14 +59,16 @@
                 {{#if r.employment.history}}
                 <section class="experience section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></span><span>Work Experience</span></h2>
+                        <h2 class="heading"><span class="heading-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></span><span>Experience</span></h2>
                         <div class="content">
                             {{#each RAW.employment.history}}
                             <div class="item">
                                 <h3 class="title">{{#if position}}{{position}} — {{/if}}<span class="place">{{#if url}}<a href="{{url}}">{{employer}}</a>{{else}}{{employer}}{{/if}}</span></h3>
                                 <p class="year">{{dateRange . "YYYY"}}{{#if location}} · {{location}}{{/if}}</p>
                                 {{#with (lookup @root.r.employment.history @index)}}
-                                {{{summary}}}
+                                <div class="summary">
+                                    {{{summary}}}
+                                </div>
                                 {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
                                 {{/with}}
                                 {{#if keywords}}<p class="text-muted">{{#each keywords}}<span class="badge bg-secondary me-1">{{this}}</span>{{/each}}</p>{{/if}}
