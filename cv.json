@@ -35,7 +35,7 @@
 		  "event pub/sub",
 		  "monitoring",
 		  "reporting"
-        ],
+        ]
       },
       {
 	    "position": "Delivery Manager",
@@ -51,7 +51,7 @@
 		  "delivery",
 		  "resourcing",
 		  "backlog management"
-        ],
+        ]
       },
       {
 	    "position": "Tech Lead",
@@ -65,7 +65,7 @@
         "keywords": [
 		  "assurance",
 		  "code quality"
-        ],
+        ]
       },		
       {
 	    "position": "Tech Lead / Scrum Master",
@@ -82,7 +82,7 @@
 		  "requirements",
 		  "architecture",
 		  "prioritisation"
-        ],
+        ]
       },
       {
         "position": "Scrum Master",
