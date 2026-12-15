@@ -342,12 +342,17 @@
   },
   "social": [
     {
+      "label": "LinkedIn",
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/tdroza",
+      "user": "tdroza"
+    },
+    {
       "label": "Twitter",
       "network": "Twitter",
       "url": "https://twitter.com/tdroza",
       "user": "tdroza"
-    },
-    {
+    },    {
       "label": "Github",
       "network": "Github",
       "url": "https://github.com/tdroza",
