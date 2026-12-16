@@ -1,0 +1,9 @@
+{
+  "title": "Positive",
+  "description": "The original Positive PDF design from fresh-themes 0.17.0-beta.",
+  "author": "hacksalot / FRESH themes",
+  "engine": "handlebars",
+  "template": "src/positive-html.html",
+  "stylesheet": "positive-html.css",
+  "assets": ["positive-html.css"]
+}

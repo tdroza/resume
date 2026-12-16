@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{RAW.name}}</title>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,700italic" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+  <style>{{{stylesheet}}}</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>{{initialWords RAW.name}} <span style="color: #C00000;">{{lastWord RAW.name}}</span></h1>
+      <span class="label">{{RAW.info.label}}</span>
+      <p id="contact">
+        {{#if RAW.contact.email}}<span class="email"><a href="mailto:{{RAW.contact.email}}">{{RAW.contact.email}}</a></span>{{/if}}
+        {{#if RAW.contact.phone}}<span class="phone">{{RAW.contact.phone}}</span>{{/if}}
+        {{#if RAW.contact.website}}<span class="website"><a href="{{RAW.contact.website}}">{{RAW.contact.website}}</a></span>{{/if}}
+      </p>
+    </header>
+
+    {{#if RAW.info.brief}}
+    <section id="summary">{{{r.info.brief}}}</section>
+    {{/if}}
+
+    {{#if RAW.skills.sets}}
+    <section id="skills">
+      <header><span class="fa fa-lg fa-code" aria-hidden="true"></span><h2>skills</h2></header>
+      <table>
+        <thead><tr><th>Skill</th><th>Keywords</th></tr></thead>
+        <tbody>
+          {{#each RAW.skills.sets}}
+          <tr><td style="width: 25%;">{{name}}</td><td class="keywords">{{#each skills}}{{this}} {{/each}}</td></tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </section>
+    {{/if}}
+
+    {{#if RAW.employment.history}}
+    <section id="employment">
+      <header><span class="fa fa-lg fa-building" aria-hidden="true"></span><h2>employment</h2></header>
+      {{#each RAW.employment.history}}
+      <div>
+        <h3>{{#if position}}<em>{{position}}</em>, {{/if}}{{#if url}}<a href="{{url}}">{{employer}}</a>{{else}}{{employer}}{{/if}}</h3>
+        <span class="tenure">{{dateRange this}}</span>
+        {{#if location}}<span class="location">{{location}}</span>{{/if}}
+        {{#with (lookup @root.r.employment.history @index)}}
+        {{{summary}}}
+        {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
+        {{/with}}
+        {{#if keywords}}<span class="keywords">{{#each keywords}}{{this}} {{/each}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{#if RAW.projects}}
+    <section id="projects">
+      <header><span class="fa fa-lg fa-star" aria-hidden="true"></span><h2>projects</h2></header>
+      {{#each RAW.projects}}
+      <div>
+        <h3>{{#if url}}<a href="{{url}}">{{title}}</a>{{else}}{{title}}{{/if}}</h3>
+        {{#if start}}<span class="tenure">{{dateRange this}}</span>{{/if}}
+        {{#with (lookup @root.r.projects @index)}}
+        {{{summary}}}
+        {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
+        {{/with}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{#if RAW.education.history}}
+    <section id="education">
+      <header><span class="fa fa-lg fa-mortar-board" aria-hidden="true"></span><h2>education</h2></header>
+      {{#each RAW.education.history}}
+      <div>
+        <h3>{{#if title}}<em>{{title}}</em>, {{/if}}{{institution}}</h3>
+        <span class="tenure">{{dateRange this}}</span>
+        {{#if location}}<span class="location">{{location}}</span>{{/if}}
+        {{#with (lookup @root.r.education.history @index)}}
+        {{{summary}}}
+        {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
+        {{/with}}
+        {{#if curriculum}}<span class="keywords">{{#each curriculum}}{{this}} {{/each}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{#if RAW.writing}}
+    <section id="writing">
+      <header><span class="fa fa-lg fa-pencil" aria-hidden="true"></span><h2>writing</h2></header>
+      {{#each RAW.writing}}
+      <div>
+        <h3><em>{{#if url}}<a href="{{url}}">{{title}}</a>{{else}}{{title}}{{/if}}</em>, {{#if publisher.name}}{{publisher.name}}{{else}}{{publisher}}{{/if}}</h3>
+        <span class="tenure">{{formatDate date "YYYY"}}</span>
+        {{#with (lookup @root.r.writing @index)}}
+        {{{summary}}}
+        {{#if highlights}}<ul>{{#each highlights}}<li>{{{this}}}</li>{{/each}}</ul>{{/if}}
+        {{/with}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+  </main>
+</body>
+</html>

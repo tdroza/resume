@@ -5,11 +5,11 @@
   "main": "index.js",
   "scripts": {
     "build": "npm run analyze && npm run createCVHTML && npm run createCVPDF && npm run createResumeHTML",
-    "createCVHTML": "hackmyresume build cv.json to out/index.html -t positive",
+    "createCVHTML": "node scripts/build-cv-html.js",
     "createCVPDF": "node scripts/print-with-puppeteer.js",
     "createResumeHTML": "node scripts/build-resume-html.js",
-    "analyze": "hackmyresume analyze cv.json",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "analyze": "node scripts/analyze-resume.js",
+    "test": "node --test --test-isolation=none"
   },
   "repository": {
     "type": "git",
@@ -28,7 +28,11 @@
   },
   "homepage": "https://github.com/tdroza/resume#readme",
   "dependencies": {
-    "hackmyresume": "^1.9.0-beta",
+    "handlebars": "^4.7.10",
+    "markdown-it": "^15.0.3",
     "puppeteer": "^26.1.0"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
